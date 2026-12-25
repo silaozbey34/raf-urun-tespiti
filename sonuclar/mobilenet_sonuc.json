@@ -1,0 +1,13 @@
+{
+  "model": "mobilenet",
+  "test_goruntu": 2935,
+  "test_urun": 431419,
+  "epoch": 6,
+  "egitim_goruntu": 8215,
+  "map50": 0.337,
+  "precision": 0.474,
+  "recall": 0.397,
+  "f1": 0.432,
+  "guven_esigi": 0.35,
+  "parametre_milyon": 18.9
+}
